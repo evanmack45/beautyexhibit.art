@@ -18,12 +18,12 @@ const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) fails.p
 
 const FROZEN = {
   "index.html": "43b317a4255283b60a731a449e320efd04e5a9d22672ad9dd13e48836cb784c6",
-  "rules.html": "d454df30a2d24d3dcd486447e86bfaa04380446a7851b5b2e19dbf3ea99cfa61",
-  "faq.html": "e68722e524aee3c307b886a8fd277af7319822ca266bcb5fe8b4b91dba98327c",
+  "rules.html": "600eb77d003e1584f462aedb10353e44719afe7c779bfb372dc0ea43f86d2510",
+  "faq.html": "64544f7910df86183f6ff7c30fb2746526a338ee1cc462ff259d56f2629822ba",
   "submit-w9q4/index.html": "c621c5a8b183c472d1ab8925d52279e446f3bb39dcf114e187e3eaf0bc2ba108",
   "js/config.js": "6cb2084042775ad0e6e9cdce2c7d5a1f8f2eead874a97fa7556703d461ed4f37",
   "js/app.js": "6543e5bf7b7deb2c884b55b9400416aa9799aeb819f63bf5326d9d6b701eaf44",
-  "css/site.css": "c155a51ce7fb741cf7ee1b1b18eb1c0a65d21a41869788956233e1b5ba33f0b6",
+  "css/site.css": "776d12d57b8f4aa9387bffcaca68964f09b7cf3a21d2b7feb58e46d9396120c6",
   "img/winter-light.svg": "28e3372534a45a78211b0faadce485dc918e46e3cc26fb5a32ca42c374acea3a",
   "CNAME": "c1d520f856aea274b6a5151fb687f197f228f2a7be94d04ddaeab9849de111fb",
   "robots.txt": "efe7526968badb40d4ca331484c77f50fe00a79a032d158eb20b2f73a0f619a3",

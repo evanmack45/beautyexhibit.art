@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" role="img" aria-labelledby="rcTitle rcDesc">
+  <title id="rcTitle">A drawn record card with eight lined fields</title>
+  <desc id="rcDesc">A site graphic: a dark card, eight gold rules, and a band of pale light. Not an exhibition entry.</desc>
+  <rect width="1600" height="520" fill="#0c0b0a"/>
+  <rect x="36" y="28" width="1528" height="464" fill="#141311" stroke="#d7c4a0" stroke-width="2"/>
+  <polygon points="820,28 1564,28 1564,250 600,492 36,492 36,300" fill="#efe9dc" opacity="0.14"/>
+  <polygon points="900,28 1564,28 1564,210 700,492" fill="#d7c4a0" opacity="0.28"/>
+  <g fill="none" stroke="#d7c4a0" stroke-width="1.5" opacity="0.95">
+    <line x1="80" y1="92" x2="1520" y2="92"/>
+    <line x1="80" y1="140" x2="1520" y2="140"/>
+    <line x1="80" y1="188" x2="1520" y2="188"/>
+    <line x1="80" y1="236" x2="1520" y2="236"/>
+    <line x1="80" y1="284" x2="1520" y2="284"/>
+    <line x1="80" y1="332" x2="1520" y2="332"/>
+    <line x1="80" y1="380" x2="1520" y2="380"/>
+    <line x1="80" y1="428" x2="1520" y2="428"/>
+  </g>
+  <g fill="#d7c4a0">
+    <rect x="80" y="76" width="44" height="5"/>
+    <rect x="80" y="124" width="62" height="5"/>
+    <rect x="80" y="172" width="36" height="5"/>
+    <rect x="80" y="220" width="54" height="5"/>
+    <rect x="80" y="268" width="40" height="5"/>
+    <rect x="80" y="316" width="58" height="5"/>
+    <rect x="80" y="364" width="30" height="5"/>
+    <rect x="80" y="412" width="50" height="5"/>
+    <rect x="280" y="76" width="520" height="5" opacity="0.7"/>
+    <rect x="280" y="124" width="380" height="5" opacity="0.7"/>
+    <rect x="280" y="172" width="610" height="5" opacity="0.7"/>
+    <rect x="280" y="220" width="290" height="5" opacity="0.7"/>
+    <rect x="280" y="268" width="470" height="5" opacity="0.7"/>
+    <rect x="280" y="316" width="340" height="5" opacity="0.7"/>
+    <rect x="280" y="364" width="210" height="5" opacity="0.7"/>
+    <rect x="280" y="412" width="430" height="5" opacity="0.7"/>
+  </g>
+</svg>

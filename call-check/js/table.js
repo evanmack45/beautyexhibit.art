@@ -59,6 +59,31 @@
       mount.appendChild(note);
     }
 
+    var first = result.records[0];
+    if (first && !first.example) {
+      var card = document.createElement("article");
+      card.id = "card";
+      card.setAttribute("aria-label", "First listed call");
+      var heading = document.createElement("h2");
+      heading.className = "cc-lead-title";
+      heading.textContent = first.fields.title.value;
+      card.appendChild(heading);
+      var dl = document.createElement("dl");
+      for (var i = 0; i < S.FIELDS.length; i++) {
+        var key = S.FIELDS[i].key;
+        if (key === "title") continue;
+        var dt = document.createElement("dt");
+        dt.textContent = S.FIELDS[i].label;
+        var dd = document.createElement("dd");
+        dd.setAttribute("data-field", key);
+        dd.innerHTML = fieldCell(first.fields[key]);
+        dl.appendChild(dt);
+        dl.appendChild(dd);
+      }
+      card.appendChild(dl);
+      mount.appendChild(card);
+    }
+
     var wrap = document.createElement("div");
     wrap.className = "cc-table-wrap";
     var table = document.createElement("table");

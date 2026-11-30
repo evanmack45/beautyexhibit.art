@@ -38,16 +38,25 @@
 
   <main id="main">
     <div class="wrap">
+      <div class="fold-screen">
       <header class="page-head">
+        <figure class="hero-art">
+          <picture>
+            <source type="image/webp" srcset="img/winter-light-hero-800.webp 800w, img/winter-light-hero-1280.webp 1280w" sizes="(min-width: 1200px) 1152px, 100vw">
+            <img src="img/winter-light-hero-1280.jpg" srcset="img/winter-light-hero-800.jpg 800w, img/winter-light-hero-1280.jpg 1280w" sizes="(min-width: 1200px) 1152px, 100vw" width="1280" height="720" alt="An oil painting of an empty room in winter. A tall window, a wooden chair beside a dresser with a vase of bare branches, and a band of pale gold light across the wall and the floorboards.">
+          </picture>
+          <figcaption class="caption">AI-generated image made for this site. Not an exhibition entry or a real artist&rsquo;s work.</figcaption>
+        </figure>
         <h1>Rules and rubric</h1>
         <p class="deck">The Winter Light call is paused. We&rsquo;re not taking entries or payments right now.</p>
+        <p class="fold-control" data-call-closed-only><a class="btn" data-waitlist-mailto href="mailto:winterlight@agentmail.to?subject=Tell%20me%20when%20Beauty%20Exhibit%20opens%20a%20call">Tell me when a call opens</a></p>
       </header>
+      </div>
 
       <section class="section" aria-labelledby="enter-heading">
         <h2 id="enter-heading">How to enter</h2>
         <div class="prose">
           <p>When a call is open, entry is $5 and covers up to three works. There are no other fees. You pay the fee through the Stripe checkout, then you&rsquo;re sent to a page with the email address and the list of what to include with your images.</p>
-          <p data-call-closed-only><a class="btn" data-waitlist-mailto href="mailto:winterlight@agentmail.to?subject=Tell%20me%20when%20Beauty%20Exhibit%20opens%20a%20call">Tell me when a call opens</a></p>
           <p data-call-open-only hidden><a class="btn" data-pay href="#enter">Enter for $5</a></p>
         </div>
       </section>

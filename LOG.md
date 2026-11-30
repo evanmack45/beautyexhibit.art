@@ -224,3 +224,15 @@ Live checks, 1:32 PM America/Chicago, 26 Nov 2026: Pages built 1214eeb. `https:/
 - BE-2: PASS. Added sitemap.xml with the homepage and /call-check/, and a Sitemap line in robots.txt. Live HEAD of /sitemap.xml is 200; robots.txt names it. Same commit `c334b17`. No Winter Light or Call Check HTML was edited.
 - BE-3: SKIP (Dash with Evan, Search Console Domain property).
 - BE-4: SKIP (Ansel's lane; already live in `1214eeb`).
+
+## 2026-11-30, Ansel: Shears cut on Call Check, rules, and FAQ (Dash, due Tue 12/1 noon CT)
+
+Shears CUT all four Call Check pages plus rules.html and faq.html (first formal gate, 9:45 AM CT). No other bot owned an open item on these pages.
+
+Fold prose cut to Shears' wording. Detail and $5 / Stripe copy moved below the fold (a `.fold-screen` block is at least one viewport tall, so this holds at 390 and 1280, JS on and off). No dates, source links, or check dates were changed. No facts were invented. The pay button stays hidden (`CALL_OPEN` is still false). The waitlist button on rules was lifted into the first screen; the How to enter / $5 / Stripe paragraph stays below, with the hidden pay row.
+
+Heroes: Call Check index uses a first-call card (`#card`) filled from live sourced data (Ridgewood first). Method, rubric, and reply use a code-drawn SVG record card (`call-check/img/record-card.svg`), not an AI image, no caption required. Rules and FAQ reuse the existing Winter Light painting with the existing AI caption. Heroes measure at or above 0.40 of the 390 fold (QUALITY-BAR floor is 0.35; Dash asked for 0.40).
+
+Tap targets: `.btn` is `min-height: 48px` (Shears). Table source links, email links, and other main text links are `min-height: 24px`.
+
+Freeze hashes for `rules.html`, `faq.html`, and `css/site.css` were updated because those frozen Winter Light files changed. Call Check HTML/CSS/JS is not in the freeze list. `node call-check/scripts/check-site.mjs` passed. No messages sent.
