@@ -14,7 +14,7 @@
     el.hidden = open;
   });
 
-  if (open) {
+  if (open && c.stripePaymentLink) {
     document.querySelectorAll("[data-pay]").forEach(function (el) {
       el.setAttribute("href", c.stripePaymentLink);
     });

@@ -161,3 +161,43 @@
 }
 
 .fold-screen .cc-actions { margin: 0 0 1rem; }
+
+.fold-screen #cc-table {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fold-screen #cc-table noscript {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fold-screen #cc-table #card {
+  flex: 1 1 auto;
+}
+
+/* With JS off, give the fold-screen a definite height so the empty-state
+   card grows to the bottom of the first screen instead of leaving a blank. */
+.fold-screen:has(.cc-noscript-card) {
+  height: calc(100dvh - 4.75rem);
+  min-height: calc(100dvh - 4.75rem);
+  padding-bottom: 0;
+}
+
+#card.cc-noscript-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+#card.cc-noscript-card p {
+  margin: 0;
+  max-width: 24rem;
+  font-size: 1.15rem;
+}
