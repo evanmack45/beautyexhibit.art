@@ -1,6 +1,2 @@
 User-agent: *
 Allow: /
-Disallow: /submit-w9q4/
-
-Sitemap: https://beautyexhibit.art/sitemap.xml
-
