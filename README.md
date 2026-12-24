@@ -1,15 +1,9 @@
 # Beauty Exhibit
 
-A juried online exhibition at [beautyexhibit.art](https://beautyexhibit.art/).
+[beautyexhibit.art](https://beautyexhibit.art/) has shown a "coming soon" page since 23 December 2026. The site was not finished, and a full redesign is likely.
 
-The first open call is **Winter Light**. Entry is $5 and covers up to three works when a call is open. The call is paused. We are not taking entries or payments right now.
-
-This is a plain static site (HTML, CSS, and JavaScript). There is no build step.
-
-`CALL_OPEN` in `js/config.js` is the switch for the home-page and rules offer. While it is `false`, the site shows “Call paused” and a waitlist mailto to `winterlight@agentmail.to`. The Stripe URL is not put in the HTML. Set `CALL_OPEN` to `true` only when a call is actually open and the money rule is met (product tested end to end, named fulfillment owner). The $5 Payment Link itself is `STRIPE_PAYMENT_LINK` in the same file. After payment, Stripe redirects to `/submit-w9q4/`, which is not linked from the rest of the site.
-
-This domain is listed for sale: [Afternic listing](https://www.afternic.com/domain/beautyexhibit.art).
-
-## Call Check
-
-A free, sourced list of what public pages say about open art calls, at `/call-check/`. Facts, source links, and "not found" only. No ratings and no payment button. The table is rendered from `call-check/data/calls.json`, which is a byte-identical copy of `/workspace/scout/callcheck-20.json` (20 sourced calls, compiled 2026-11-24). See `call-check/README.md`.
+- `index.html` is the whole page. It loads nothing from anywhere else. `404.html` is the same page, so every old address shows it too. Change both together.
+- The old site is saved in full as [old-site-2026-12-23](https://github.com/evanmack45/beautyexhibit.art/tree/old-site-2026-12-23): Winter Light, the rules, the FAQ, Call Check and the build log.
+- The page says the name and "Coming soon" and nothing else. That is on purpose: no email address, no sign-up, no payment.
+- Before anything from the old site comes back: its payment link is switched off at Stripe, and nobody has confirmed that its email address still receives mail.
+- Before the redesign starts, check whether the domain is still listed for sale at Afternic.
